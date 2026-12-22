@@ -19,14 +19,16 @@
   <style>
     html, body { margin: 0; height: 100%; background: #050817; overflow: hidden; overscroll-behavior: none; }
     /* Oyunun kendi açılış ekranıyla aynı ölçü ve yerde: geçişte hiçbir şey
-       zıplamaz. Tuğlalar oyun yüklendikçe tek tek yanar. */
-    #splash { position: fixed; inset: 0; z-index: 2147482000; background: #050817; }
-    #splash .art { position: absolute; left: 50%; top: 50%; width: 144px; height: 143.13px; margin: -71.565px 0 0 -72px; }
+       zıplamaz. Tuğlalar oyun yüklendikçe tek tek yanar. Alçak ekranda simge
+       ile marka çakışmasın diye hepsi birlikte küçülür (--u). */
+    #splash { --u: min(1px, 100vh / 460); position: fixed; inset: 0; z-index: 2147482000; background: #050817; }
+    @supports (height: 1dvh) { #splash { --u: min(1px, 100dvh / 460); } }
+    #splash .art { position: absolute; left: 50%; top: 50%; width: calc(144 * var(--u)); height: calc(143.13 * var(--u)); margin: calc(-71.565 * var(--u)) 0 0 calc(-72 * var(--u)); }
     #splash .art img { position: absolute; }
     #splash .brick { opacity: 0.16; transition: opacity 260ms ease-out; }
     #splash .brick.on { opacity: 1; animation: pop 320ms ease-out; }
-    #splash .brand { position: absolute; left: 50%; bottom: 60px; width: 137px; height: 80px; margin-left: -68.5px; }
-    @keyframes pop { 40% { transform: translateY(-7px) scale(1.08); } }
+    #splash .brand { position: absolute; left: 50%; bottom: calc(60 * var(--u)); width: calc(137 * var(--u)); height: calc(80 * var(--u)); margin-left: calc(-68.5 * var(--u)); }
+    @keyframes pop { 40% { transform: translateY(calc(-7 * var(--u))) scale(1.08); } }
   </style>
   <link rel="stylesheet" href="splash/pieces.css">
   <link rel="manifest" href="manifest.json">

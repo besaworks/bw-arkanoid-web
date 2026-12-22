@@ -1,9 +1,9 @@
 /* tool/blender/pack.py üretir; elle değiştirme. */
-#splash .r { left: 0.0px; top: 0.0px; width: 47.0px; height: 38.0px; }
-#splash .o { left: 48.65px; top: 0.0px; width: 46.75px; height: 38.0px; }
-#splash .y { left: 97.09px; top: 0.0px; width: 47.0px; height: 38.0px; }
-#splash .g { left: 0.0px; top: 27.49px; width: 47.0px; height: 38.0px; }
-#splash .c { left: 48.65px; top: 27.49px; width: 46.75px; height: 38.0px; }
-#splash .b { left: 97.09px; top: 27.49px; width: 47.0px; height: 38.0px; }
-#splash .ball { left: 76.15px; top: 71.78px; width: 32.5px; height: 32.75px; }
-#splash .paddle { left: 5.67px; top: 111.27px; width: 132.75px; height: 31.75px; }
+#splash .r { left: calc(0.0 * var(--u)); top: calc(0.0 * var(--u)); width: calc(47.0 * var(--u)); height: calc(38.0 * var(--u)); }
+#splash .o { left: calc(48.65 * var(--u)); top: calc(0.0 * var(--u)); width: calc(46.75 * var(--u)); height: calc(38.0 * var(--u)); }
+#splash .y { left: calc(97.09 * var(--u)); top: calc(0.0 * var(--u)); width: calc(47.0 * var(--u)); height: calc(38.0 * var(--u)); }
+#splash .g { left: calc(0.0 * var(--u)); top: calc(27.49 * var(--u)); width: calc(47.0 * var(--u)); height: calc(38.0 * var(--u)); }
+#splash .c { left: calc(48.65 * var(--u)); top: calc(27.49 * var(--u)); width: calc(46.75 * var(--u)); height: calc(38.0 * var(--u)); }
+#splash .b { left: calc(97.09 * var(--u)); top: calc(27.49 * var(--u)); width: calc(47.0 * var(--u)); height: calc(38.0 * var(--u)); }
+#splash .ball { left: calc(76.15 * var(--u)); top: calc(71.78 * var(--u)); width: calc(32.5 * var(--u)); height: calc(32.75 * var(--u)); }
+#splash .paddle { left: calc(5.67 * var(--u)); top: calc(111.27 * var(--u)); width: calc(132.75 * var(--u)); height: calc(31.75 * var(--u)); }
