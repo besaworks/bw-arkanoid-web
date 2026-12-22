@@ -6,6 +6,7 @@
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="3D görünümlü tuğla kırma oyunu">
     <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Arkanoid 3D">
   <link rel="apple-touch-icon" href="icons/Icon-maskable-192.png">
@@ -15,6 +16,8 @@
   <meta name="theme-color" content="#050817">
   <style>
     html, body { margin: 0; height: 100%; background: #050817; overflow: hidden; }
+    /* iPhone ana ekrandan açınca altta çentik boyu kadar boşluk bırakabiliyor. */
+    @media (display-mode: standalone) { html { min-height: calc(100% + env(safe-area-inset-top)); } }
     #loading { position: fixed; inset: 0; display: grid; place-items: center; color: #fff; font: 700 18px system-ui, sans-serif; }
   </style>
   <link rel="manifest" href="manifest.json">
