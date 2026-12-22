@@ -5,7 +5,7 @@
   "display": "standalone",
   "background_color": "#050817",
   "theme_color": "#050817",
-  "description": "3D görünümlü tuğla kırma oyunu",
+  "description": "3D brick breaker game",
   "orientation": "portrait",
   "prefer_related_applications": false,
   "icons": [

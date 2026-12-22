@@ -97,7 +97,7 @@ class CompiledApp {
       AH: x0 => x0.height,
       AI: (x0,x1) => { x0.disabled = x1 },
       AJ: x0 => x0.state,
-      AK: x0 => x0.fontManifest,
+      AK: x0 => x0.extraAssets,
       B: s => printToConsole(s),
       BB: o => {
         if (o === undefined || o === null) return 0;
@@ -116,7 +116,7 @@ class CompiledApp {
       BH: x0 => x0.width,
       BI: (map, o, v) => map.set(o, v),
       BJ: (x0,x1) => globalThis.removeEventListener(x0,x1),
-      BK: x0 => x0.assetManifest,
+      BK: x0 => x0.fontManifest,
       C: Function.prototype.call.bind(Number.prototype.toString),
       CB: (a, i, v) => a[i] = v,
       CC: (t, s) => t.set(s),
@@ -127,7 +127,7 @@ class CompiledApp {
       CH: x0 => x0.clientHeight,
       CI: (map, o) => map.get(o),
       CJ: x0 => x0.suspend(),
-      CK: x0 => x0.buildConfig,
+      CK: x0 => x0.assetManifest,
       D: Function.prototype.call.bind(BigInt.prototype.toString),
       DB: (jsArray, jsArrayOffset, wasmArray, wasmArrayOffset, length) => {
         const setValue = dartInstance.exports.$wasmI8ArraySet;
@@ -143,7 +143,7 @@ class CompiledApp {
       DH: x0 => x0.clientWidth,
       DI: () => new WeakMap(),
       DJ: (wasmFunction,f) => finalizeWrapper(f, function(x0) { return wasmFunction(f,arguments.length,x0) }),
-      DK: x0 => x0.length,
+      DK: x0 => x0.buildConfig,
       E: (exn) => {
         let stackString = exn.toString();
         let frames = stackString.split('\n');
@@ -167,7 +167,7 @@ class CompiledApp {
       EH: x0 => x0.innerWidth,
       EI: (a, l) => a.length = l,
       EJ: () => globalThis.DeviceOrientationEvent.requestPermission(),
-      EK: x0 => x0.getReader(),
+      EK: x0 => x0.length,
       F: () => new Error().stack,
       FB: (jsArray, jsArrayOffset, wasmArray, wasmArrayOffset, length) => {
         const setValue = dartInstance.exports.$wasmI32ArraySet;
@@ -188,7 +188,7 @@ class CompiledApp {
       FH: (x0,x1) => x0.removeChild(x1),
       FI: (x0,x1,x2) => x0.set(x1,x2),
       FJ: (x0,x1) => globalThis.addEventListener(x0,x1),
-      FK: x0 => x0.value,
+      FK: x0 => x0.getReader(),
       G: s => JSON.stringify(s),
       GB: Function.prototype.call.bind(String.prototype.toLowerCase),
       GC: Function.prototype.call.bind(DataView.prototype.getUint32),
@@ -199,7 +199,7 @@ class CompiledApp {
       GH: x0 => x0.firstChild,
       GI: x0 => x0.close(),
       GJ: () => globalThis.screen.orientation.angle,
-      GK: x0 => x0.done,
+      GK: x0 => x0.value,
       H: Function.prototype.call.bind(Number.prototype.toString),
       HB: (o, p, r) => o.replaceAll(p, () => r),
       HC: Function.prototype.call.bind(DataView.prototype.setUint32),
@@ -210,7 +210,7 @@ class CompiledApp {
       HH: x0 => x0.viewConstraints,
       HI: x0 => x0.height,
       HJ: x0 => x0.gamma,
-      HK: x0 => x0.read(),
+      HK: x0 => x0.done,
       I: Function.prototype.call.bind(String.prototype.indexOf),
       IB: (x0,x1) => x0[x1],
       IC: o => {
@@ -230,7 +230,7 @@ class CompiledApp {
       IH: x0 => x0.hostElement,
       II: x0 => x0.width,
       IJ: x0 => x0.beta,
-      IK: x0 => x0.body,
+      IK: x0 => x0.read(),
       J: (s, p, i) => s.lastIndexOf(p, i),
       JB: x0 => x0.length,
       JC: Function.prototype.call.bind(DataView.prototype.getInt32),
@@ -246,7 +246,7 @@ class CompiledApp {
       JH: (wasmFunction,f) => finalizeWrapper(f, function(x0) { return wasmFunction(f,arguments.length,x0) }),
       JI: (x0,x1,x2,x3,x4,x5) => x0.createImageBitmap(x1,x2,x3,x4,x5),
       JJ: (a, i) => a.splice(i, 1),
-      JK: (x0,x1) => new OffscreenCanvas(x0,x1),
+      JK: x0 => x0.body,
       K: (exn) => {
         if (exn instanceof Error) {
           return exn.stack;
@@ -263,7 +263,7 @@ class CompiledApp {
       KH: x0 => ({runApp: x0}),
       KI: (x0,x1) => x0.createImageBitmap(x1),
       KJ: a => a.pop(),
-      KK: x0 => x0.assetBase,
+      KK: (x0,x1) => new OffscreenCanvas(x0,x1),
       L: o => o === undefined,
       LB: x0 => x0.flags,
       LC: o => {
@@ -278,7 +278,7 @@ class CompiledApp {
       LH: Function.prototype.call.bind(DataView.prototype.setBigInt64),
       LI: x0 => new Blob(x0),
       LJ: x0 => x0.playbackRate,
-      LK: x0 => x0.loader,
+      LK: x0 => x0.assetBase,
       M: o => String(o),
       MB: (s, m) => {
         try {
@@ -295,7 +295,7 @@ class CompiledApp {
       MH: Function.prototype.call.bind(DataView.prototype.getBigInt64),
       MI: x0 => x0.close(),
       MJ: (x0,x1) => x0.getItem(x1),
-      MK: () => globalThis._flutter,
+      MK: x0 => x0.loader,
       N: (c) =>
       queueMicrotask(() => dartInstance.exports.$invokeCallback(c)),
       NB: o => o instanceof RegExp,
@@ -307,6 +307,7 @@ class CompiledApp {
       NH: (o, start, length) => new BigInt64Array(o.buffer, o.byteOffset + start, length),
       NI: x0 => x0.naturalHeight,
       NJ: (x0,x1) => x0.key(x1),
+      NK: () => globalThis._flutter,
       O: (x0,x1) => x0.didCreateEngineInitializer(x1),
       OB: s => s.trim(),
       OC: Function.prototype.call.bind(DataView.prototype.setUint16),
@@ -783,7 +784,7 @@ class CompiledApp {
       zG: x0 => x0.innerHeight,
       zH: (x0,x1) => { x0.spellcheck = x1 },
       zI: x0 => x0.resume(),
-      zJ: x0 => x0.extraAssets,
+      zJ: () => globalThis.removeSplashFromWeb(),
 
     };
 
