@@ -6,7 +6,7 @@
   "background_color": "#050817",
   "theme_color": "#050817",
   "description": "3D brick breaker game",
-  "orientation": "portrait",
+  "orientation": "portrait-primary",
   "prefer_related_applications": false,
   "icons": [
     {

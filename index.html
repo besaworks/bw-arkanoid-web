@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html translate="no" class="notranslate">
 <head>
     <base href="/bw-arkanoid-web/">
   <meta charset="UTF-8">
@@ -17,7 +17,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#050817">
   <style>
-    html, body { margin: 0; height: 100%; background: #050817; overflow: hidden; overscroll-behavior: none; }
+    /* Boy ve taşma burada kilitlenmez: iPhone'da ana ekrandan açılınca sayfa
+       ekranın tamamını kaplamaz. Oyun kendi yerini kendisi ayarlar. */
+    html, body { margin: 0; background: #050817; overscroll-behavior: none; }
     /* Oyunun kendi açılış ekranıyla aynı ölçü ve yerde: geçişte hiçbir şey
        zıplamaz. Tuğlalar oyun yüklendikçe tek tek yanar. Alçak ekranda simge
        ile marka çakışmasın diye hepsi birlikte küçülür (--u). */
@@ -32,6 +34,13 @@
   </style>
   <link rel="stylesheet" href="splash/pieces.css">
   <link rel="manifest" href="manifest.json">
+  <script>
+    // Ekranın en kenarından başlayan kaydırma önceki sayfaya götürmesin.
+    document.addEventListener('touchstart', (e) => {
+      const x = e.touches[0]?.clientX;
+      if (x < 24 || x > innerWidth - 24) e.preventDefault();
+    }, { passive: false });
+  </script>
 </head>
 <body>
   <div id="splash" aria-hidden="true">
