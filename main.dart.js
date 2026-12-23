@@ -12007,19 +12007,19 @@ break
 default:s=null}a=s.az(0,a).az(0,new A.c0("\u202c",B.at))}if(c.a.length===0)return a
 return c.az(0,new A.c0("\n",B.at)).az(0,a)},
 x7(a){if(a==null)return B.v
-if(a)return B.S
+if(a)return B.T
 return B.eu},
 a6c(a){var s,r,q,p=a.a,o=p!==B.cM?1:0
 if(p===B.cN)o|=2
 s=a.b
-if(s===B.S)o|=4
+if(s===B.T)o|=4
 if(a.w)o|=8
 if(a.x)o|=16
 r=a.r
-if(r===B.S)o|=32
+if(r===B.T)o|=32
 q=a.c
 if(q!==B.v)o|=64
-if(q===B.S)o|=128
+if(q===B.T)o|=128
 if(a.y)o|=256
 if(a.z)o|=512
 if(a.Q)o|=1024
@@ -12030,7 +12030,7 @@ if(a.ay)o|=16384
 if(a.ch)o|=32768
 q=a.d
 if(q!==B.v)o|=65536
-if(q===B.S)o|=131072
+if(q===B.T)o|=131072
 if(a.CW)o|=262144
 if(a.cx)o|=524288
 if(a.cy)o|=1048576
@@ -12041,11 +12041,11 @@ if(a.dy)o|=16777216
 if(p===B.dy)o|=33554432
 p=a.e
 if(p!==B.v)o|=67108864
-if(p===B.S)o|=134217728
+if(p===B.T)o|=134217728
 if(s!==B.v)o|=268435456
 p=a.f
 if(p!==B.v)o|=536870912
-return p===B.S?o|1073741824:o},
+return p===B.T?o|1073741824:o},
 pr:function pr(a,b){this.a=a
 this.b=b},
 cX:function cX(a){this.a=a},
@@ -17167,14 +17167,14 @@ if(!(r/2147483647<0.1)){r=B.f.W(r*48271,p)
 b.a=r
 if(r/2147483647<n)for(r=s*2,q=0;q<4;++q)l.push(new A.e_(r+B.f.W(q,2),B.f.ad(q,2),m.$0(),!0))
 else l.push(new A.e_(s*2,0,m.$0(),!1))}}return l},
-nr(a,a0,a1){var s,r,q,p,o,n,m,l,k,j,i,h=A.kH(a0),g=a1!=null,f=a===1452,e=!f,d=!e||B.f.W(a,10)===9,c=e&&a>0&&B.f.W(a,10)===0,b=d?B.T:A.alp(a,a0,h)
+nr(a,a0,a1){var s,r,q,p,o,n,m,l,k,j,i,h=A.kH(a0),g=a1!=null,f=a===1452,e=!f,d=!e||B.f.W(a,10)===9,c=e&&a>0&&B.f.W(a,10)===0,b=d?B.U:A.alp(a,a0,h)
 e=g?1:0
 s=c?0.6:1
 r=b.c==null?0:0.2
 q=Math.min(1,e+a/1452*s+r)
 p=A.als(a,h,d,q,g)
 e=b===B.Z
-if(e||b===B.U)for(s=p.length,r=t.yH,o=0;o<p.length;p.length===s||(0,A.i)(p),++o){n=p[o]
+if(e||b===B.R)for(s=p.length,r=t.yH,o=0;o<p.length;p.length===s||(0,A.i)(p),++o){n=p[o]
 m=A.c([],r)
 for(l=J.bu(n),k=l.gM(n);k.n();){j=k.gB()
 m.push(j==="#"?null:j)}l.lK(n,0,m)}if(b.d>0)A.alr(p,b,q,h)
@@ -17185,7 +17185,7 @@ else i=A.alv(p,a,h,g?1:A.alu(a,c))
 e=1-q
 if(b===B.a1){s=B.d.aA(75+i.length*1.2)
 s=B.f.ad(s*(g?3:5),5)}else s=0
-if(b===B.U){r=A.alt(i)
+if(b===B.R){r=A.alt(i)
 r*=g?1.3:1}else r=0
 if(d)if(f)f=60
 else{f=B.d.aA(q*28)
@@ -17197,7 +17197,7 @@ else{m=g?2:0
 m=13-6*q-m}return new A.AC(a,a1,b,i,11.2+5.3*(1-e*e),s,r,f,m)},
 alt(a){return(17.2-new A.aj(a,new A.Rt(),A.Y(a).i("aj<1,f>")).a84(0,new A.Ru())*0.72/2-3.4)/(70+a.length)},
 alp(a,b,c){var s
-if(a<5)return B.T
+if(a<5)return B.U
 switch(a){case 5:s=B.aq
 break
 case 7:s=B.a1
@@ -17206,7 +17206,7 @@ case 8:s=B.ao
 break
 case 12:s=B.Z
 break
-case 16:s=B.U
+case 16:s=B.R
 break
 case 17:s=B.ar
 break
@@ -17214,7 +17214,7 @@ case 21:s=B.ap
 break
 default:s=B.EX[B.d.aH(c.c5()*7)]
 c=A.kH(b*611953)
-if(s===B.T&&c.c5()<0.5)s=B.Ey[B.d.aH(c.c5()*3)]
+if(s===B.U&&c.c5()<0.5)s=B.Ey[B.d.aH(c.c5()*3)]
 break}return s},
 alu(a,b){var s,r=A.hr(a),q=(a-r.gp(0))/(r.c-r.gp(0))
 A:{if(B.k2===r||B.h9===r){s=0
@@ -17284,7 +17284,7 @@ q=!B.e.A(n,q==null?"#":q)}else q=!1
 if(q)l.push(new A.A(s,r))}l=new A.Rr(l,c,a)
 if(m.$2(14,0.4))l.$2("I",2+B.d.aH(c.c5()*3))
 if(m.$2(24,0.35))l.$2("M",1+B.d.aH(c.c5()*2))
-if(e||d===B.Z||d===B.U)return
+if(e||d===B.Z||d===B.R)return
 if(!m.$2(34,0.35))return
 p=B.c.a65(a,new A.Rp())
 o=B.d.aH(c.c5()*2)*2-1
@@ -18064,7 +18064,7 @@ s=B.l.h(0,A.Q((s.length===0?B.k:B.c.gp(s)).gI())).b
 i=i.f.f
 g.push(new A.f9(!1,h,f,A.c([new A.A(s,new A.a6N()),new A.A(B.l.h(0,A.Q((i.length===0?B.k:B.c.gp(i)).gI())).d,new A.a6O())],q),l,l))
 return g},
-aq9(a){var s,r,q=null,p=t.p,o=A.dB(A.c([A.e4(q,q,q,new A.qF(a,B.kd,B.DE,B.kd),B.MO),new A.eg(a,new A.C(0,256,160,416),78,0.5,q),A.yU(new A.eg(a,new A.C(0,256,160,416),78,1,q),B.k8,B.cV)],p),B.K,B.O,B.R)
+aq9(a){var s,r,q=null,p=t.p,o=A.dB(A.c([A.e4(q,q,q,new A.qF(a,B.kd,B.DE,B.kd),B.MO),new A.eg(a,new A.C(0,256,160,416),78,0.5,q),A.yU(new A.eg(a,new A.C(0,256,160,416),78,1,q),B.k8,B.cV)],p),B.K,B.O,B.S)
 p=A.c([o],p)
 for(s=0;s<2;++s){r=B.E8[s]
 p.push(A.a09(B.P,new A.tY(new A.o8(!0,$.aS()),!1,o,q),r,q,q))}return A.dd(B.ag,p,B.Q,B.cx)},
@@ -23637,7 +23637,7 @@ r.toString
 q.setAttribute("disabled",r)}else{q===$&&A.b()
 q.removeAttribute("aria-disabled")
 q.removeAttribute("disabled")}s=s.a
-s=s.a===B.cN||s.d===B.S?o:"false"
+s=s.a===B.cN||s.d===B.T?o:"false"
 r=p.a
 r===$&&A.b()
 s=A.O(s)
@@ -23656,7 +23656,7 @@ bz(){var s,r,q=this.a
 if((q.x1&1)!==0){s=q.a.b
 if(s!==B.v&&!q.gz8()){q=q.p4
 q===$&&A.b()
-r=s===B.S
+r=s===B.T
 q=B.LM.A(0,q)
 s=this.b.a
 if(q){s===$&&A.b()
@@ -23702,7 +23702,7 @@ bz(){var s,r=this.a
 if((r.x1&1)!==0){r=r.a.e
 s=this.b.a
 if(r!==B.v){s===$&&A.b()
-r=A.O(r===B.S)
+r=A.O(r===B.T)
 r.toString
 s.setAttribute("aria-expanded",r)}else{s===$&&A.b()
 s.removeAttribute("aria-expanded")}}}}
@@ -23719,8 +23719,8 @@ if(p.r!==B.v&&!p.fr){p=r.d
 if(p.b==null){s=r.b.a
 s===$&&A.b()
 p.Ln(q.p2,s)}q=q.a
-if(q.r===B.S){q=q.c
-q=q===B.v||q===B.S}else q=!1
+if(q.r===B.T){q=q.c
+q=q===B.v||q===B.T}else q=!1
 p.IU(q)}else{r.d.u3()
 if(q.a.fr){q=r.b.a
 q===$&&A.b()
@@ -23889,7 +23889,7 @@ switch((s==null?$.aT=A.cf():s).f.a){case 1:p.U2()
 break
 case 0:p.DS()
 break}p.a0g()
-p.x.IU(p.c.a.r===B.S)},
+p.x.IU(p.c.a.r===B.T)},
 U2(){var s=this.w,r=s.disabled
 r.toString
 if(!r)return
@@ -24270,7 +24270,7 @@ bz(){var s,r=this.a
 if((r.x1&1)!==0){r=r.a.f
 s=this.b.a
 if(r!==B.v){s===$&&A.b()
-r=A.O(r===B.S)
+r=A.O(r===B.T)
 r.toString
 s.setAttribute("aria-required",r)}else{s===$&&A.b()
 s.removeAttribute("aria-required")}}}}
@@ -25766,14 +25766,14 @@ p=q.y
 o=p.d
 p=p.b
 r.setProperty("height",A.n(o-p)+"px","")
-if(q.a.r===B.S){if(!J.l(v.G.document.activeElement,s)&&q.a.c===B.S)q.p3.x.push(new A.Ys(m))
+if(q.a.r===B.T){if(!J.l(v.G.document.activeElement,s)&&q.a.c===B.T)q.p3.x.push(new A.Ys(m))
 r=$.D9
 if(r!=null)r.a15(m)}r=q.z
 if(r!=null&&r.length!==0){if((q.x1&1024)!==0){r=A.O(r)
 r.toString
 s.setAttribute("aria-label",r)}}else s.removeAttribute("aria-label")
 r=q.a.f
-if(r!==B.v){r=A.O(r===B.S)
+if(r!==B.v){r=A.O(r===B.T)
 r.toString
 s.setAttribute("aria-required",r)}else s.removeAttribute("aria-required")
 n=q.as
@@ -25783,7 +25783,7 @@ s.setAttribute("aria-description",r)}else s.removeAttribute("aria-description")
 m.a0f()},
 HJ(){var s=this.w
 s===$&&A.b()
-s.disabled=this.c.a.c!==B.S},
+s.disabled=this.c.a.c!==B.T},
 gFn(){var s=this.w
 s===$&&A.b()
 s=s.getAttribute("name")
@@ -25828,7 +25828,7 @@ s.focus($.c9())},
 $S:1}
 A.Yr.prototype={
 $1(a){var s=this.a,r=s.c
-if(r.p3.d!==B.fM&&r.a.r===B.S)return
+if(r.p3.d!==B.fM&&r.a.r===B.T)return
 r=$.D9
 if(r!=null)if(r.dx===s)r.eE()},
 $S:1}
@@ -33951,7 +33951,7 @@ if(this===B.hn||a===B.hn)return B.hn
 return B.cM}}
 A.uo.prototype={
 C(){return"Tristate."+this.b},
-bX(a){if(this===B.S||a===B.S)return B.S
+bX(a){if(this===B.T||a===B.T)return B.T
 if(this===B.eu||a===B.eu)return B.eu
 return B.v}}
 A.tN.prototype={
@@ -39081,7 +39081,7 @@ p=s
 break B
 p=a}o=A.anY(o,p)
 e=b.P
-C:{d=B.R===e
+C:{d=B.S===e
 if(d&&a1){p=a0
 break C}if(d||B.cq===e){p=o.a
 break C}p=a}c=A.anZ(new A.T(p,o.b),a3,b.u)
@@ -58422,7 +58422,7 @@ if(s.w>0){s=$.N().f.f
 s=B.l.h(0,A.Q((s.length===0?B.k:B.c.gp(s)).gI())).c3.h(0,h.e.gmZ())
 s.toString}else{r=s.c
 if(r===B.as){s=$.N().f.f
-s=B.l.h(0,A.Q((s.length===0?B.k:B.c.gp(s)).gI())).u}else if(r!==B.T){s=$.N().f.f
+s=B.l.h(0,A.Q((s.length===0?B.k:B.c.gp(s)).gI())).u}else if(r!==B.U){s=$.N().f.f
 s=B.l.h(0,A.Q((s.length===0?B.k:B.c.gp(s)).gI())).y1.h(0,h.e.c)
 s.toString}else if(s.b!=null){s=$.N().f.f
 s=B.l.h(0,A.Q((s.length===0?B.k:B.c.gp(s)).gI())).T}else{s=$.N().f.f
@@ -58542,7 +58542,7 @@ for(s=h.y2,r=s.length,p=0;p<r;++p)s[p].e+=a
 B.c.by(s,new A.Zm())},
 a0_(a){var s,r,q,p,o,n,m,l,k=this,j=k.e
 j===$&&A.b()
-if(j.c===B.U&&k.c===B.aG&&!k.giH())k.a_i(a)
+if(j.c===B.R&&k.c===B.aG&&!k.giH())k.a_i(a)
 if(k.e.c===B.Z&&k.aj.length===0)k.U0()
 if(k.e.c===B.as&&k.c===B.aG)k.Ud()
 for(j=k.p4,s=j.length,r=70*a,q=a*4,p=a*3,o=0;o<j.length;j.length===s||(0,A.i)(j),++o){n=j[o]
@@ -60302,7 +60302,7 @@ g=p.S(B.X)?1.1:0.75
 g=i/h*g
 a8.dN(q,B.bX,0,128,l-g,l+g,k-g,k+g,A.bp(m,1,0,j))}s=a9.e
 s===$&&A.b()
-if(s.c===B.U&&a9.c!==B.L)a8.TP(a9)
+if(s.c===B.R&&a9.c!==B.L)a8.TP(a9)
 if(a9.glB()===4)a8.TK(a9)
 for(s=a9.y1,r=s.length,p=a8.z,l=a8.Q,o=0;o<s.length;s.length===r||(0,A.i)(s),++o){f=s[o]
 e=f.e/0.7
@@ -61174,7 +61174,7 @@ s=s.f.f
 s=B.l.h(0,A.Q((s.length===0?B.k:B.c.gp(s)).gI())).aj.h(0,A.a7g(l.ghf()))
 s.toString
 p=t.p
-s=A.dB(A.c([new A.hv(r,26,k),B.MW,q,A.c5(s,1,B.fY,A.fm(k,k,B.kO,k,k,k,k,k,k,k,k,14,k,k,B.aC,k,1.25,!0,k,k,k,k,k,k,k,k),k)],p),B.K,B.O,B.R)
+s=A.dB(A.c([new A.hv(r,26,k),B.MW,q,A.c5(s,1,B.fY,A.fm(k,k,B.kO,k,k,k,k,k,k,k,k,14,k,k,B.aC,k,1.25,!0,k,k,k,k,k,k,k,k),k)],p),B.K,B.O,B.S)
 q=A.c([],p)
 for(o=0;r=$.abg(),o<r.length;++o)q.push(l.a_D(o))
 n=A.aE([null,0],t.st,t.S)
@@ -61186,7 +61186,7 @@ s=A.c([new A.dO(B.Bp,s,k),q,A.zD(new A.A3(B.z8,new A.Di(new A.a1q(l),r,!0,!0,!0,
 r=l.a
 r.toString
 if(!r.nQ(l.ghf()))s.push(l.Xz())
-return A.yU(A.dB(s,B.K,B.O,B.R),j,B.cV)},
+return A.yU(A.dB(s,B.K,B.O,B.S),j,B.cV)},
 a_D(a){var s,r=this,q=null,p=r.gki(),o=a===r.gki()?B.l2:q
 o=A.eV(q,A.hw(18),o,q)
 s=$.N().f.f
@@ -61216,14 +61216,14 @@ s=q
 break}p=t.p
 s=A.c([A.c5(s,k,k,A.fm(k,k,B.j,k,k,k,k,k,k,k,k,15,k,k,B.aC,k,1.25,!0,k,k,k,k,k,k,k,k),k)],p)
 if(i){o=r.f.f
-s.push(A.c5(B.l.h(0,A.Q((o.length===0?B.k:B.c.gp(o)).gI())).p1+": "+l.a.w,k,k,A.fm(k,k,B.Ah,k,k,k,k,k,k,k,k,14,k,k,B.aC,k,1.25,!0,k,k,k,k,k,k,k,k),k))}s=A.c([A.zD(A.dB(s,B.b2,B.O,B.R))],p)
+s.push(A.c5(B.l.h(0,A.Q((o.length===0?B.k:B.c.gp(o)).gI())).p1+": "+l.a.w,k,k,A.fm(k,k,B.Ah,k,k,k,k,k,k,k,k,14,k,k,B.aC,k,1.25,!0,k,k,k,k,k,k,k,k),k))}s=A.c([A.zD(A.dB(s,B.b2,B.O,B.S))],p)
 if(i){p=l.a.w
 o=p<h
 n=o?k:new A.a1l(l)
 m=A.ap(o?4280956256:4292909584)
 m=A.eV(k,A.hw(12),m,k)
 r=r.f.f
-s.push(A.cK(!0,A.f0(k,A.e2(k,A.c5(B.e.e1(B.l.h(0,A.Q((r.length===0?B.k:B.c.gp(r)).gI())).p3,j,""+h),k,k,A.fm(k,k,B.j,k,k,k,k,k,k,k,k,15,k,k,B.aC,k,1.25,!0,k,k,k,k,k,k,k,k),k),k,k,m,k,k,B.Bn,k),!1,k,k,n,k,k,k),!1,p>=h,!1,!1,k,k,k,k,k,k,k,k,k,k))}return new A.dO(B.lo,A.ff(s,B.K,B.O,B.R),k)},
+s.push(A.cK(!0,A.f0(k,A.e2(k,A.c5(B.e.e1(B.l.h(0,A.Q((r.length===0?B.k:B.c.gp(r)).gI())).p3,j,""+h),k,k,A.fm(k,k,B.j,k,k,k,k,k,k,k,k,15,k,k,B.aC,k,1.25,!0,k,k,k,k,k,k,k,k),k),k,k,m,k,k,B.Bn,k),!1,k,k,n,k,k,k),!1,p>=h,!1,!1,k,k,k,k,k,k,k,k,k,k))}return new A.dO(B.lo,A.ff(s,B.K,B.O,B.S),k)},
 a_E(a){var s=this
 s.bg(new A.a1p(s,a))
 if(s.a.nQ(a))s.a.a70(a)},
@@ -61341,7 +61341,7 @@ e=e.a
 g=e.e.a
 if(g!=null){e=A.e4(f,f,f,new A.iQ(e.d,g,!1,f),B.MN)
 d=q.f.f
-j.push(A.ff(A.c([e,B.MP,A.zD(new A.ix(B.l.h(0,A.Q((d.length===0?B.k:B.c.gp(d)).gI())).ae+"\n"+A.x9(g),18,B.j,f))],h),B.K,B.O,B.R))}return A.aer(o,A.c([l,A.ZK(new A.Bk(r,A.dB(j,B.K,B.qV,B.R),f),128,f)],h),s,470,n,m,p)},
+j.push(A.ff(A.c([e,B.MP,A.zD(new A.ix(B.l.h(0,A.Q((d.length===0?B.k:B.c.gp(d)).gI())).ae+"\n"+A.x9(g),18,B.j,f))],h),B.K,B.O,B.S))}return A.aer(o,A.c([l,A.ZK(new A.Bk(r,A.dB(j,B.K,B.qV,B.S),f),128,f)],h),s,470,n,m,p)},
 $S:407}
 A.a1M.prototype={
 $0(){},
@@ -61374,7 +61374,7 @@ h=!l||k?B.ca:B.f1
 g=new A.mB(h,k?3:1.5,B.c4,-1)
 h=Math.min(m,7)
 l=!l||k?B.ca:B.Al
-q.push(A.e2(e,A.dB(A.c([new A.eg(p,new A.C(192,160,288,256),26,1,e),new A.ix(A.n(25*h),18,l,e)],r),B.K,B.e4,B.R),e,e,new A.kw(j,e,new A.pE(g,g,g,g),new A.iR(i,i,i,i),e),66,e,e,64))}d=A.c([new A.ix(d,18,B.j,e),new A.En(B.x6,8,8,q,e)],r)
+q.push(A.e2(e,A.dB(A.c([new A.eg(p,new A.C(192,160,288,256),26,1,e),new A.ix(A.n(25*h),18,l,e)],r),B.K,B.e4,B.S),e,e,new A.kw(j,e,new A.pE(g,g,g,g),new A.iR(i,i,i,i),e),66,e,e,64))}d=A.c([new A.ix(d,18,B.j,e),new A.En(B.x6,8,8,q,e)],r)
 if(a0>0){r=$.N().f.f
 d.push(new A.ix(B.e.e1(B.l.h(0,A.Q((r.length===0?B.k:B.c.gp(r)).gI())).ak,"{n}",""+a0),20,B.ca,e))}if(c.w>0){r=$.N().f.f
 r=B.l.h(0,A.Q((r.length===0?B.k:B.c.gp(r)).gI())).bb.h(0,c.gmZ())
@@ -61664,7 +61664,7 @@ k=B.l.h(0,A.Q((k.length===0?B.k:B.c.gp(k)).gI())).cy
 s=t.p
 r=A.c([],s)
 for(q=0;q<2;++q)r.push(A.e2(o,o,B.j,o,o,18,B.BC,o,5))
-return A.nR(A.dd(B.ag,A.c([A.nI(o,A.ff(A.c([n,m,A.zD(A.ff(A.c([l,A.cK(!0,A.f0(B.a2,A.ZK(A.ff(r,B.K,B.e4,B.R),48,48),!1,o,o,p.e,o,o,o),!1,o,!1,!1,o,o,o,o,k,o,o,o,o,o)],s),B.K,B.qU,B.R))],s),B.K,B.O,B.R),o,16,6,10,o),A.nI(14,new A.hR(!0,p.mw(new A.Qf(p),new A.Qg(),t.aZ),o),o,0,0,o,o),new A.hR(!0,new A.fC(B.P,o,o,p.mw(new A.Qh(p),new A.Qi(p),t.y7),o),o)],s),B.Q,B.cx),B.cW)}}
+return A.nR(A.dd(B.ag,A.c([A.nI(o,A.ff(A.c([n,m,A.zD(A.ff(A.c([l,A.cK(!0,A.f0(B.a2,A.ZK(A.ff(r,B.K,B.e4,B.S),48,48),!1,o,o,p.e,o,o,o),!1,o,!1,!1,o,o,o,o,k,o,o,o,o,o)],s),B.K,B.qU,B.S))],s),B.K,B.O,B.S),o,16,6,10,o),A.nI(14,new A.hR(!0,p.mw(new A.Qf(p),new A.Qg(),t.aZ),o),o,0,0,o,o),new A.hR(!0,new A.fC(B.P,o,o,p.mw(new A.Qh(p),new A.Qi(p),t.y7),o),o)],s),B.Q,B.cx),B.cW)}}
 A.Q9.prototype={
 $0(){var s=this.a.c
 return new A.ft(s.Q,s.w,1+B.f.ad(s.ay,4))},
@@ -61683,7 +61683,7 @@ q=r
 r=s
 s=q}s=A.c([A.c5(s,p,p,B.et,p),A.c5(""+a.a,p,p,B.wT,p)],t.p)
 if(o>0){r=r.f.f
-s.push(A.c5(B.l.h(0,A.Q((r.length===0?B.k:B.c.gp(r)).gI())).p1+" "+o,p,p,B.et.Je(B.l9),p))}return A.dB(s,B.b2,B.O,B.R)},
+s.push(A.c5(B.l.h(0,A.Q((r.length===0?B.k:B.c.gp(r)).gI())).p1+" "+o,p,p,B.et.Je(B.l9),p))}return A.dB(s,B.b2,B.O,B.S)},
 $S:416}
 A.Qb.prototype={
 $0(){var s=this.a,r=s.c,q=r.e
@@ -61697,7 +61697,7 @@ $S:417}
 A.Qc.prototype={
 $1(a){var s=null,r=a.a,q=a.b,p=A.c([A.c5(r.a,s,s,B.et,s),A.c5(""+r.b,s,s,B.wT,s)],t.p)
 if(q!=null)p.push(A.c5(q.a,s,s,B.et.Je(q.b),s))
-return A.dB(p,B.K,B.O,B.R)},
+return A.dB(p,B.K,B.O,B.S)},
 $S:418}
 A.Qd.prototype={
 $0(){return this.a.c.ax},
@@ -61707,7 +61707,7 @@ $1(a){var s,r,q=null,p=$.N().f.f
 p=B.l.h(0,A.Q((p.length===0?B.k:B.c.gp(p)).gI())).cx
 s=A.c([],t.p)
 for(r=0;r<a;++r)s.push(A.a9_("assets/images/life.webp",!1,B.aJ,q,q,q,q,25))
-return A.cK(q,A.ff(s,B.K,B.O,B.R),!1,q,!1,!1,q,q,q,q,p+": "+a,q,q,q,q,q)},
+return A.cK(q,A.ff(s,B.K,B.O,B.S),!1,q,!1,!1,q,q,q,q,p+": "+a,q,q,q,q,q)},
 $S:419}
 A.Qf.prototype={
 $0(){var s,r,q=A.c([],t.Dq)
@@ -61721,20 +61721,17 @@ q=r.a
 p=r.b
 r=A.ap((A.a7G(q.d,0,0.45)|4278190080)>>>0)
 o=new A.b8(6,6)
-m.push(A.e2(n,A.c5(q.c+" "+p,n,n,B.et.a34(B.j,"Icons",B.Ee,16),n),n,n,new A.kw(r,n,n,new A.iR(o,o,o,o),n),n,B.Bw,B.BB,n))}return A.ff(m,B.K,B.e4,B.R)},
+m.push(A.e2(n,A.c5(q.c+" "+p,n,n,B.et.a34(B.j,"Icons",B.Ee,16),n),n,n,new A.kw(r,n,n,new A.iR(o,o,o,o),n),n,B.Bw,B.BB,n))}return A.ff(m,B.K,B.e4,B.S)},
 $S:421}
 A.Qh.prototype={
-$0(){var s,r,q=this.a.c,p=q.u
-if(q.giH()){s=q.e
-s===$&&A.b()
-s=s.c.c!=null}else s=!1
-if(s){s=$.N().f.f
-s=B.l.h(0,A.Q((s.length===0?B.k:B.c.gp(s)).gI())).y2
-r=q.e
-r===$&&A.b()
-r=s.h(0,r.c)
-s=r}else s=null
-return new A.ft(p,s,q.giH()&&!q.ok)},
+$0(){var s,r=this.a.c,q=r.u,p=r.e
+p===$&&A.b()
+s=p.c
+if(r.giH())p=s.c!=null||s===B.R
+else p=!1
+if(p){p=$.N().f.f
+p=B.l.h(0,A.Q((p.length===0?B.k:B.c.gp(p)).gI())).y2.h(0,s)}else p=null
+return new A.ft(q,p,r.giH()&&!r.ok)},
 $S:422}
 A.Qi.prototype={
 $1(a){var s,r=null,q=a.a,p=a.b,o=A.c([],t.p)
@@ -61961,12 +61958,12 @@ p=""+n
 l=m?", "+A.x9(62):""
 k=m?h.a.at:i
 j=h.a.r
-k=h.uC(A.ff(A.c([A.c5(p,i,i,B.jK.Jf(18),i),B.wE,new A.eg(h.a.c,new A.C(0,160,96,256),26,1,i)],r),B.K,B.O,B.R),p+" \u2b50"+l,j,k)
+k=h.uC(A.ff(A.c([A.c5(p,i,i,B.jK.Jf(18),i),B.wE,new A.eg(h.a.c,new A.C(0,160,96,256),26,1,i)],r),B.K,B.O,B.S),p+" \u2b50"+l,j,k)
 p=o.f.f
 p=B.l.h(0,A.Q((p.length===0?B.k:B.c.gp(p)).gI())).p1
 o=h.a
 l=""+o.f.e
-q.push(A.nR(new A.fC(B.jX,i,i,A.ff(A.c([s,B.jB,k,B.jB,h.Sz(A.ff(A.c([new A.eg(o.c,new A.C(192,160,288,256),24,1,i),B.wE,A.c5(l,i,i,B.jK.Jf(18),i)],r),B.K,B.O,B.R),p+" "+l)],r),B.K,B.O,B.cq),i),B.lm))
+q.push(A.nR(new A.fC(B.jX,i,i,A.ff(A.c([s,B.jB,k,B.jB,h.Sz(A.ff(A.c([new A.eg(o.c,new A.C(192,160,288,256),24,1,i),B.wE,A.c5(l,i,i,B.jK.Jf(18),i)],r),B.K,B.O,B.S),p+" "+l)],r),B.K,B.O,B.cq),i),B.lm))
 q.push(A.op(new A.a3n(h),h.a.y,t.lo))
 return A.dd(B.ag,q,B.Q,B.bd)},
 $S:155}
@@ -62333,13 +62330,13 @@ k=s.f.f
 h=B.l.h(0,A.Q((k.length===0?B.k:B.c.gp(k)).gI())).aj.h(0,A.a7g(h))
 h.toString
 k=t.p
-h=A.c([new A.hv(p,40,i),o,n,A.dB(A.c([m,l,j.pz(h)],k),B.K,B.O,B.R)],k)
+h=A.c([new A.hv(p,40,i),o,n,A.dB(A.c([m,l,j.pz(h)],k),B.K,B.O,B.S)],k)
 if(g){g=s.f.f
 h.push(j.pz(B.l.h(0,A.Q((g.length===0?B.k:B.c.gp(g)).gI())).to))}g=s.f.f
 g=B.l.h(0,A.Q((g.length===0?B.k:B.c.gp(g)).gI())).x1
 s=s.f.f
-h.push(A.dB(A.c([new A.hu(g,!0,j.e,i),new A.hu(B.l.h(0,A.Q((s.length===0?B.k:B.c.gp(s)).gI())).x2,!1,j.f,i)],k),B.K,B.O,B.R))
-return A.dd(B.ag,A.c([B.xh,B.f9,A.nR(A.yh(A.kR(A.e2(i,A.dB(h,B.ce,B.iK,B.R),i,i,r,580,i,B.lp,330),B.bG)),B.hL)],k),B.Q,B.bd)},
+h.push(A.dB(A.c([new A.hu(g,!0,j.e,i),new A.hu(B.l.h(0,A.Q((s.length===0?B.k:B.c.gp(s)).gI())).x2,!1,j.f,i)],k),B.K,B.O,B.S))
+return A.dd(B.ag,A.c([B.xh,B.f9,A.nR(A.yh(A.kR(A.e2(i,A.dB(h,B.ce,B.iK,B.S),i,i,r,580,i,B.lp,330),B.bG)),B.hL)],k),B.Q,B.bd)},
 Fx(a,b,c){var s=null
 return A.c5(a,s,s,A.fm(s,s,b,s,s,s,s,s,s,s,s,c,s,s,B.aC,s,1.25,!0,s,s,s,s,s,s,s,s),B.be)},
 pz(a){return this.Fx(a,B.j,18)}}
@@ -62456,7 +62453,7 @@ s=A.eV(A.ku(B.ca,2),s,B.cc,p)
 r=A.c([new A.hv(q.d,36,p)],r)
 B.c.H(r,q.w)
 r.push(new A.hu(q.e,!0,q.f,p))
-o.push(A.nR(A.yh(A.kR(A.e2(p,A.dB(r,B.K,B.iK,B.R),p,p,s,q.c,p,B.lp,330),B.bG)),B.hL))
+o.push(A.nR(A.yh(A.kR(A.e2(p,A.dB(r,B.K,B.iK,B.S),p,p,s,q.c,p,B.lp,330),B.bG)),B.hL))
 return A.dd(B.ag,o,B.Q,B.bd)}}
 A.a0O.prototype={
 $0(){},
@@ -65247,9 +65244,9 @@ B.ap=new A.e8("C",11,5,"glass")
 B.aq=new A.e8("G",6,2,"gold")
 B.Z=new A.e8("K",0,6,"crystal")
 B.ar=new A.e8("S",5,4,"silver")
-B.T=new A.e8(null,0,0,"clear")
+B.U=new A.e8(null,0,0,"clear")
 B.a1=new A.e8(null,0,1,"timed")
-B.U=new A.e8(null,0,7,"descend")
+B.R=new A.e8(null,0,7,"descend")
 B.as=new A.e8(null,0,8,"endless")
 B.lA=new A.A4(0,"forward")
 B.lB=new A.A4(1,"reverse")
@@ -65568,7 +65565,7 @@ B.EM=s([],t.n)
 B.is=s([],t.t)
 B.lZ=s([],t.zz)
 B.EW=s([!1,!0],t.sj)
-B.EX=s([B.T,B.T,B.T,B.aq,B.a1,B.Z,B.U],t.lA)
+B.EX=s([B.U,B.U,B.U,B.aq,B.a1,B.Z,B.R],t.lA)
 B.F4=s([4,0,0,0,0,0,0,0,0,0,0,0,4,1,1,1,1,1,1,1,1,1,2,2,2,4,2,4,4,4,4,4,3,3,3,3,3,3,3,3,3,3,3,2,3,0,2,0,4,4,4,1,4,0,0,0,0,3,0,0,0,4,4],t.t)
 B.lM=s([57,60,64],t.t)
 B.lL=s([53,57,60],t.t)
@@ -65703,7 +65700,7 @@ B.iK=new A.jg(3,"spaceBetween")
 B.H7=new A.jg(4,"spaceAround")
 B.qV=new A.jg(5,"spaceEvenly")
 B.cq=new A.AM(0,"min")
-B.R=new A.AM(1,"max")
+B.S=new A.AM(1,"max")
 B.H8=new A.nw(96,160,96,96,1,"starOff")
 B.qW=new A.nw(160,256,160,160,5,"chestOpen")
 B.H9=new A.nw(0,160,96,96,0,"star")
@@ -66251,8 +66248,8 @@ B.FI=s(["N\xe9on","Football","Basket","Tennis","Volley","Baseball","Ballon de pl
 B.E0=s(["Neon","Futebol","Basquete","T\xeanis","V\xf4lei","Beisebol","Bola de praia","Golfe","Boliche","Bilhar 8","Bilhar 9","Dado","Discoteca","Terra","Lua","Marte","J\xfapiter","Saturno","Netuno","Sol","Gal\xe1xia","Esta\xe7\xe3o espacial","Lava","Cristal de gelo","Floco de neve","Plasma","Rel\xe2mpago","Favo de energia","Grade cyber","Circuito","Radioativo","Pixel","Esmeralda","Rubi","Safira","Ametista","Diamante","Opala","Tesouro de ouro","A\xe7o","Cobre","M\xe1rmore","Veio de ouro","Madeira","Carbono","Bolinha de gude","Arco-\xedris","Damas","Camuflagem","Azulejo turco","Novelo de l\xe3","Estrelas","BESA","Futsal","Pingue-pongue","Pilates","Disco de h\xf3quei","Moeda","Handebol","Frisbee","Peso de arremesso"],t.s)
 B.I1=new A.ad([B.dJ,B.Es,B.ch,B.DT,B.dK,B.El,B.dL,B.EC,B.dM,B.F6,B.dN,B.FI,B.dO,B.E0],t.yO)
 B.Ei=s(["Spor","Uzay","Do\u011fa","Ta\u015f ve maden","Efsane"],t.s)
-B.HF=new A.ad([B.T,"TA\u015eLARI KIR",B.a1,"S\xdcREYE KAR\u015eI",B.aq,"ALTINLARI KIR",B.ao,"BRONZLARI KIR",B.ar,"G\xdcM\xdc\u015eLER\u0130 KIR",B.ap,"CAMLARI KIR",B.Z,"KR\u0130STAL\u0130 \u0130ND\u0130R",B.U,"TA\u015eLAR \u0130N\u0130YOR"],t._)
-B.HM=new A.ad([B.T,"B\xfct\xfcn ta\u015flar\u0131 k\u0131r.",B.a1,"S\xfcre bitmeden b\xfct\xfcn ta\u015flar\u0131 k\u0131r.",B.aq,"Alt\u0131n ta\u015flar\u0131n hepsini k\u0131r\u0131nca b\xf6l\xfcm biter.",B.ao,"Bronz ta\u015flar\u0131n hepsini k\u0131r\u0131nca b\xf6l\xfcm biter.",B.ar,"G\xfcm\xfc\u015f ta\u015flar\u0131n hepsini k\u0131r\u0131nca b\xf6l\xfcm biter.",B.ap,"Cam ta\u015flar\u0131n hepsini k\u0131r\u0131nca b\xf6l\xfcm biter.",B.Z,"Alt\u0131ndaki ta\u015flar\u0131 k\u0131r; kristal a\u015fa\u011f\u0131 inince b\xf6l\xfcm biter.",B.U,"Ta\u015flar \xe7izgiye inmeden hepsini k\u0131r."],t._)
+B.HF=new A.ad([B.U,"TA\u015eLARI KIR",B.a1,"S\xdcREYE KAR\u015eI",B.aq,"ALTINLARI KIR",B.ao,"BRONZLARI KIR",B.ar,"G\xdcM\xdc\u015eLER\u0130 KIR",B.ap,"CAMLARI KIR",B.Z,"KR\u0130STAL\u0130 \u0130ND\u0130R",B.R,"TA\u015eLAR \u0130N\u0130YOR"],t._)
+B.HM=new A.ad([B.U,"B\xfct\xfcn ta\u015flar\u0131 k\u0131r.",B.a1,"S\xfcre bitmeden b\xfct\xfcn ta\u015flar\u0131 k\u0131r.",B.aq,"Alt\u0131n ta\u015flar\u0131n hepsini k\u0131r\u0131nca b\xf6l\xfcm biter.",B.ao,"Bronz ta\u015flar\u0131n hepsini k\u0131r\u0131nca b\xf6l\xfcm biter.",B.ar,"G\xfcm\xfc\u015f ta\u015flar\u0131n hepsini k\u0131r\u0131nca b\xf6l\xfcm biter.",B.ap,"Cam ta\u015flar\u0131n hepsini k\u0131r\u0131nca b\xf6l\xfcm biter.",B.Z,"Alt\u0131ndaki ta\u015flar\u0131 k\u0131r; kristal a\u015fa\u011f\u0131 inince b\xf6l\xfcm biter.",B.R,"Ta\u015flar \xe7izgiye inmeden hepsini k\u0131r."],t._)
 B.I8=new A.ad([B.bn,"\xd6zelli\u011fi yok",B.aN,"Yandaki ta\u015f\u0131 da yakar",B.ad,"\u0130ki kat g\xfc\xe7l\xfc vurur",B.ae,"Daha \xe7ok puan verir",B.aD,"Baz\u0131 ta\u015flar\u0131 delip ge\xe7er",B.b4,"Alt\u0131n havai fi\u015fek patlat\u0131r",B.am,"Daha \xe7ok alt\u0131n d\xfc\u015f\xfcr\xfcr",B.an,"Ta\u015flara do\u011fru k\u0131vr\u0131l\u0131r",B.a9,"Biraz yava\u015f gider",B.aO,"Bazen patlama yapar",B.a8,"Daha \xe7ok g\xfc\xe7 d\xfc\u015f\xfcr\xfcr"],t.dZ)
 B.HC=new A.ad([B.aU,"GEN\u0130\u015e RAKET",B.bt,"YAVA\u015e TOP",B.bs,"\xdc\xc7 TOP",B.bb,"LAZER",B.ba,"MIKNATIS",B.X,"ATE\u015e TOPU",B.bu,"KALKAN",B.bc,"EKSTRA CAN"],t.xC)
 B.Hh=new A.ad([B.ay,"PATRON GEL\u0130YOR",B.aj,"KALKANLI PATRON",B.ai,"B\xd6L\xdcNEN PATRON",B.ah,"TA\u015e ATAN PATRON",B.aa,"ALEVL\u0130 PATRON",B.a0,"SURLARI YIK!"],t.d)
@@ -66261,8 +66258,8 @@ B.bP={I:0,M:1,O:2}
 B.HT=new A.aQ(B.bP,["Buz ta\u015f\u0131 k\u0131r\u0131l\u0131nca yan\u0131ndakileri de \xe7atlat\u0131r.","Kayan ta\u015f bo\u015fluk bulduk\xe7a yer de\u011fi\u015ftirir.","Top bir ge\xe7itten girer, \xf6tekinden \xe7\u0131kar."],t.w)
 B.Tn=new A.h8("OYNA","DEVAM ET","ANA MEN\xdc","SES\u0130 A\xc7","SES\u0130 KAPAT","FAREYLE OYNA","KLAVYEYLE OYNA","Raketi sol ve sa\u011f ok tu\u015flar\u0131yla y\xf6net, bo\u015fluk tu\u015fuyla top f\u0131rlar.","Ba\u015flatmak i\xe7in bo\u015flu\u011fa bas","PARMAKLA OYNA","YATIRARAK OYNA","Raketi fareyle y\xf6net, t\u0131klay\u0131nca top f\u0131rlar.","Raket i\xe7in telefonu sa\u011fa sola yat\u0131r, dokununca top f\u0131rlar.","Raketi parma\u011f\u0131nla s\xfcr\xfckle, dokununca top f\u0131rlar.","Skor","B\xf6l\xfcm","Rekor","Yeni rekor!","Can","Duraklat","DURAKLADI","OYUN B\u0130TT\u0130","HEPS\u0130N\u0130 KIRDIN!","Ba\u015flatmak i\xe7in dokun","B\xd6L\xdcM","B\xd6L\xdcM TAMAM","RAKET K\xdc\xc7\xdcLD\xdc","Topunu se\xe7","Kapat","BA\u015eLA","SONRAK\u0130 B\xd6L\xdcM","TEKRAR OYNA","HAR\u0130TA","Alt\u0131n","{n}. b\xf6l\xfcmde a\xe7\u0131l\u0131r","{n} alt\u0131na al","Yeni top a\xe7\u0131ld\u0131","{n} y\u0131ld\u0131zda a\xe7\u0131l\u0131r","TEBR\u0130KLER!","{n} y\u0131ld\u0131z toplad\u0131n!","{n} b\xf6l\xfcm\xfcn hepsini bitirdin!","Egemenlik d\xfcnyas\u0131 da a\xe7\u0131ld\u0131. Haritada y\u0131ld\u0131z sayac\u0131na dokununca a\xe7\u0131l\u0131r, tekrar dokununca kapan\u0131r.","TOPU KULLAN","SONRA",B.Ei,B.HF,B.HM,B.I8,B.HC,"SONSUZ MOD","G\xdcN\xdcN B\xd6L\xdcM\xdc","Bug\xfcn","Her g\xfcn \xe7ok zor yeni bir b\xf6l\xfcm, tek can\u0131n var. \xdcst \xfcste bitirdik\xe7e alt\u0131n\u0131n artar.","Bug\xfcn\xfcn alt\u0131n\u0131n\u0131 ald\u0131n. Yar\u0131n yeni b\xf6l\xfcm var.","G\xfcn\xfcn \xf6d\xfcl\xfc","{n} g\xfcn \xfcst \xfcste","MUHTE\u015eEM!","HAZ\u0130NE SANDI\u011eI","Haritada seni bir hazine sand\u0131\u011f\u0131 bekliyor!","S\xfcrpriz top","AL",B.Hh,B.Hb,B.HT)
 B.DI=s(["Sports","Space","Nature","Stone and metal","Legends"],t.s)
-B.HR=new A.ad([B.T,"BREAK THE BRICKS",B.a1,"BEAT THE CLOCK",B.aq,"BREAK THE GOLD",B.ao,"BREAK THE BRONZE",B.ar,"BREAK THE SILVER",B.ap,"BREAK THE GLASS",B.Z,"DROP THE CRYSTAL",B.U,"BRICKS INCOMING"],t._)
-B.HL=new A.ad([B.T,"Break every brick.",B.a1,"Break every brick before time runs out.",B.aq,"Break all the golden bricks to finish the level.",B.ao,"Break all the bronze bricks to finish the level.",B.ar,"Break all the silver bricks to finish the level.",B.ap,"Break all the glass bricks to finish the level.",B.Z,"Break the bricks below; the level ends when the crystal lands.",B.U,"Break them all before they reach the line."],t._)
+B.HR=new A.ad([B.U,"BREAK THE BRICKS",B.a1,"BEAT THE CLOCK",B.aq,"BREAK THE GOLD",B.ao,"BREAK THE BRONZE",B.ar,"BREAK THE SILVER",B.ap,"BREAK THE GLASS",B.Z,"DROP THE CRYSTAL",B.R,"BRICKS INCOMING"],t._)
+B.HL=new A.ad([B.U,"Break every brick.",B.a1,"Break every brick before time runs out.",B.aq,"Break all the golden bricks to finish the level.",B.ao,"Break all the bronze bricks to finish the level.",B.ar,"Break all the silver bricks to finish the level.",B.ap,"Break all the glass bricks to finish the level.",B.Z,"Break the bricks below; the level ends when the crystal lands.",B.R,"Break them all before they reach the line."],t._)
 B.Ib=new A.ad([B.bn,"No ability",B.aN,"Burns a neighbouring brick",B.ad,"Hits twice as hard",B.ae,"Scores more points",B.aD,"Goes straight through some bricks",B.b4,"Sets off golden fireworks",B.am,"Drops more gold",B.an,"Curves toward the bricks",B.a9,"Moves a little slower",B.aO,"Sometimes explodes",B.a8,"Drops more power-ups"],t.dZ)
 B.HA=new A.ad([B.aU,"WIDE PADDLE",B.bt,"SLOW BALL",B.bs,"THREE BALLS",B.bb,"LASER",B.ba,"MAGNET",B.X,"FIREBALL",B.bu,"SHIELD",B.bc,"EXTRA LIFE"],t.xC)
 B.Ho=new A.ad([B.ay,"BOSS INCOMING",B.aj,"SHIELDED BOSS",B.ai,"SPLITTING BOSS",B.ah,"BRICK THROWER",B.aa,"FLAMING BOSS",B.a0,"BREAK THE WALLS!"],t.d)
@@ -66270,8 +66267,8 @@ B.Hi=new A.ad([B.ay,"Beat the boss and break every brick.",B.aj,"It cannot be hu
 B.HW=new A.aQ(B.bP,["Breaking an ice brick cracks the ones next to it.","Sliding bricks move wherever there is a gap.","The ball enters one portal and leaves through the other."],t.w)
 B.Tl=new A.h8("PLAY","RESUME","MAIN MENU","SOUND ON","SOUND OFF","PLAY BY MOUSE","PLAY BY KEYBOARD","Move the paddle with the left and right arrow keys. Press space to launch the ball.","Press space to start","PLAY BY TOUCH","PLAY BY TILT","Move the paddle with the mouse. Click to launch the ball.","Tilt your phone to move the paddle. Tap to launch the ball.","Drag to move the paddle. Tap to launch the ball.","Score","Level","Best","New best!","Lives","Pause","PAUSED","GAME OVER","YOU BROKE THEM ALL!","Tap to start","LEVEL","LEVEL CLEAR","PADDLE SHRUNK","Choose your ball","Close","START","NEXT LEVEL","PLAY AGAIN","MAP","Gold","Unlocks at level {n}","Buy for {n} gold","New ball unlocked","Unlocks at {n} stars","CONGRATULATIONS!","You collected {n} stars!","You finished all {n} levels!","The Egemenlik world is open too. Tap the star counter on the map to turn it on or off.","USE THIS BALL","LATER",B.DI,B.HR,B.HL,B.Ib,B.HA,"ENDLESS MODE","DAILY LEVEL","Today","A very hard new level every day, with a single life. Finish day after day to earn more gold.","You got today\u2019s gold. A new level comes tomorrow.","Daily reward","{n} days in a row","AMAZING!","TREASURE CHEST","A treasure chest is waiting for you on the map!","Surprise ball","TAKE",B.Ho,B.Hi,B.HW)
 B.F9=s(["Deportes","Espacio","Naturaleza","Piedra y metal","Leyendas"],t.s)
-B.HS=new A.ad([B.T,"ROMPE LOS LADRILLOS",B.a1,"CONTRARRELOJ",B.aq,"ROMPE EL ORO",B.ao,"ROMPE EL BRONCE",B.ar,"ROMPE LA PLATA",B.ap,"ROMPE EL VIDRIO",B.Z,"BAJA EL CRISTAL",B.U,"LOS LADRILLOS BAJAN"],t._)
-B.HK=new A.ad([B.T,"Rompe todos los ladrillos.",B.a1,"Rompe todos los ladrillos antes de que acabe el tiempo.",B.aq,"Rompe todos los ladrillos de oro para terminar el nivel.",B.ao,"Rompe todos los ladrillos de bronce para terminar el nivel.",B.ar,"Rompe todos los ladrillos de plata para terminar el nivel.",B.ap,"Rompe todos los ladrillos de vidrio para terminar el nivel.",B.Z,"Rompe los ladrillos de abajo; el nivel termina cuando cae el cristal.",B.U,"R\xf3mpelos todos antes de que lleguen a la l\xednea."],t._)
+B.HS=new A.ad([B.U,"ROMPE LOS LADRILLOS",B.a1,"CONTRARRELOJ",B.aq,"ROMPE EL ORO",B.ao,"ROMPE EL BRONCE",B.ar,"ROMPE LA PLATA",B.ap,"ROMPE EL VIDRIO",B.Z,"BAJA EL CRISTAL",B.R,"LOS LADRILLOS BAJAN"],t._)
+B.HK=new A.ad([B.U,"Rompe todos los ladrillos.",B.a1,"Rompe todos los ladrillos antes de que acabe el tiempo.",B.aq,"Rompe todos los ladrillos de oro para terminar el nivel.",B.ao,"Rompe todos los ladrillos de bronce para terminar el nivel.",B.ar,"Rompe todos los ladrillos de plata para terminar el nivel.",B.ap,"Rompe todos los ladrillos de vidrio para terminar el nivel.",B.Z,"Rompe los ladrillos de abajo; el nivel termina cuando cae el cristal.",B.R,"R\xf3mpelos todos antes de que lleguen a la l\xednea."],t._)
 B.Ie=new A.ad([B.bn,"Sin habilidad",B.aN,"Quema un ladrillo vecino",B.ad,"Golpea el doble de fuerte",B.ae,"Da m\xe1s puntos",B.aD,"Atraviesa algunos ladrillos",B.b4,"Lanza fuegos artificiales dorados",B.am,"Suelta m\xe1s oro",B.an,"Gira hacia los ladrillos",B.a9,"Va un poco m\xe1s lenta",B.aO,"A veces explota",B.a8,"Suelta m\xe1s poderes"],t.dZ)
 B.Hx=new A.ad([B.aU,"PALA ANCHA",B.bt,"BOLA LENTA",B.bs,"TRES BOLAS",B.bb,"L\xc1SER",B.ba,"IM\xc1N",B.X,"BOLA DE FUEGO",B.bu,"ESCUDO",B.bc,"VIDA EXTRA"],t.xC)
 B.Hd=new A.ad([B.ay,"LLEGA EL JEFE",B.aj,"JEFE CON ESCUDO",B.ai,"JEFE DIVISIBLE",B.ah,"JEFE LANZALADRILLOS",B.aa,"JEFE EN LLAMAS",B.a0,"\xa1DERRIBA LAS MURALLAS!"],t.d)
@@ -66279,8 +66276,8 @@ B.He=new A.ad([B.ay,"Vence al jefe y rompe todos los ladrillos.",B.aj,"No recibe
 B.HX=new A.aQ(B.bP,["Al romper un ladrillo de hielo se agrietan los de al lado.","Los ladrillos deslizantes se mueven donde hay hueco.","La bola entra por un portal y sale por el otro."],t.w)
 B.Tq=new A.h8("JUGAR","CONTINUAR","MEN\xda PRINCIPAL","ACTIVAR SONIDO","SILENCIAR","JUGAR CON RAT\xd3N","JUGAR CON TECLADO","Mueve la pala con las flechas izquierda y derecha. Pulsa espacio para lanzar la bola.","Pulsa espacio para empezar","JUGAR CON EL DEDO","JUGAR INCLINANDO","Mueve la pala con el rat\xf3n. Haz clic para lanzar la bola.","Inclina el m\xf3vil para mover la pala. Toca para lanzar la bola.","Arrastra para mover la pala. Toca para lanzar la bola.","Puntos","Nivel","R\xe9cord","\xa1Nuevo r\xe9cord!","Vidas","Pausa","EN PAUSA","FIN DEL JUEGO","\xa1LOS ROMPISTE TODOS!","Toca para empezar","NIVEL","NIVEL SUPERADO","PALA REDUCIDA","Elige tu bola","Cerrar","EMPEZAR","SIGUIENTE NIVEL","JUGAR OTRA VEZ","MAPA","Oro","Se abre en el nivel {n}","Comprar por {n} de oro","Nueva bola desbloqueada","Se abre con {n} estrellas","\xa1FELICIDADES!","\xa1Has reunido {n} estrellas!","\xa1Has terminado los {n} niveles!","Tambi\xe9n se abri\xf3 el mundo Egemenlik. Toca el contador de estrellas del mapa para activarlo o quitarlo.","USAR LA BOLA","DESPU\xc9S",B.F9,B.HS,B.HK,B.Ie,B.Hx,"MODO INFINITO","NIVEL DEL D\xcdA","Hoy","Un nivel nuevo y muy dif\xedcil cada d\xeda, con una sola vida. Termina d\xedas seguidos para ganar m\xe1s oro.","Ya tienes el oro de hoy. Ma\xf1ana habr\xe1 otro nivel.","Premio del d\xeda","{n} d\xedas seguidos","\xa1INCRE\xcdBLE!","COFRE DEL TESORO","\xa1Un cofre del tesoro te espera en el mapa!","Bola sorpresa","RECOGER",B.Hd,B.He,B.HX)
 B.F3=s(["Sport","Spazio","Natura","Pietra e metallo","Leggende"],t.s)
-B.HI=new A.ad([B.T,"ROMPI I MATTONI",B.a1,"CONTRO IL TEMPO",B.aq,"ROMPI L\u2019ORO",B.ao,"ROMPI IL BRONZO",B.ar,"ROMPI L\u2019ARGENTO",B.ap,"ROMPI IL VETRO",B.Z,"FAI CADERE IL CRISTALLO",B.U,"I MATTONI SCENDONO"],t._)
-B.HH=new A.ad([B.T,"Rompi tutti i mattoni.",B.a1,"Rompi tutti i mattoni prima che scada il tempo.",B.aq,"Rompi tutti i mattoni d\u2019oro per finire il livello.",B.ao,"Rompi tutti i mattoni di bronzo per finire il livello.",B.ar,"Rompi tutti i mattoni d\u2019argento per finire il livello.",B.ap,"Rompi tutti i mattoni di vetro per finire il livello.",B.Z,"Rompi i mattoni sotto: il livello finisce quando il cristallo cade.",B.U,"Rompili tutti prima che arrivino alla linea."],t._)
+B.HI=new A.ad([B.U,"ROMPI I MATTONI",B.a1,"CONTRO IL TEMPO",B.aq,"ROMPI L\u2019ORO",B.ao,"ROMPI IL BRONZO",B.ar,"ROMPI L\u2019ARGENTO",B.ap,"ROMPI IL VETRO",B.Z,"FAI CADERE IL CRISTALLO",B.R,"I MATTONI SCENDONO"],t._)
+B.HH=new A.ad([B.U,"Rompi tutti i mattoni.",B.a1,"Rompi tutti i mattoni prima che scada il tempo.",B.aq,"Rompi tutti i mattoni d\u2019oro per finire il livello.",B.ao,"Rompi tutti i mattoni di bronzo per finire il livello.",B.ar,"Rompi tutti i mattoni d\u2019argento per finire il livello.",B.ap,"Rompi tutti i mattoni di vetro per finire il livello.",B.Z,"Rompi i mattoni sotto: il livello finisce quando il cristallo cade.",B.R,"Rompili tutti prima che arrivino alla linea."],t._)
 B.Ic=new A.ad([B.bn,"Nessuna abilit\xe0",B.aN,"Brucia un mattone vicino",B.ad,"Colpisce due volte pi\xf9 forte",B.ae,"D\xe0 pi\xf9 punti",B.aD,"Attraversa alcuni mattoni",B.b4,"Lancia fuochi d\u2019artificio dorati",B.am,"Fa cadere pi\xf9 oro",B.an,"Curva verso i mattoni",B.a9,"Va un po\u2019 pi\xf9 piano",B.aO,"A volte esplode",B.a8,"Fa cadere pi\xf9 poteri"],t.dZ)
 B.HD=new A.ad([B.aU,"RACCHETTA LARGA",B.bt,"PALLA LENTA",B.bs,"TRE PALLE",B.bb,"LASER",B.ba,"MAGNETE",B.X,"PALLA DI FUOCO",B.bu,"SCUDO",B.bc,"VITA EXTRA"],t.xC)
 B.Hn=new A.ad([B.ay,"ARRIVA IL BOSS",B.aj,"BOSS CON SCUDO",B.ai,"BOSS CHE SI DIVIDE",B.ah,"BOSS LANCIAMATTONI",B.aa,"BOSS INFUOCATO",B.a0,"ABBATTI LE MURA!"],t.d)
@@ -66288,8 +66285,8 @@ B.Hl=new A.ad([B.ay,"Sconfiggi il boss e rompi tutti i mattoni.",B.aj,"Non subis
 B.HV=new A.aQ(B.bP,["Un mattone di ghiaccio, rompendosi, incrina quelli vicini.","I mattoni scorrevoli si spostano dove c\u2019\xe8 spazio.","La palla entra in un portale ed esce dall\u2019altro."],t.w)
 B.Tp=new A.h8("GIOCA","RIPRENDI","MENU PRINCIPALE","ATTIVA AUDIO","DISATTIVA AUDIO","GIOCA COL MOUSE","GIOCA CON TASTIERA","Muovi la racchetta con le frecce sinistra e destra. Premi spazio per lanciare la palla.","Premi spazio per iniziare","GIOCA COL DITO","GIOCA INCLINANDO","Muovi la racchetta col mouse. Fai clic per lanciare la palla.","Inclina il telefono per muovere la racchetta. Tocca per lanciare la palla.","Trascina per muovere la racchetta. Tocca per lanciare la palla.","Punti","Livello","Record","Nuovo record!","Vite","Pausa","IN PAUSA","FINE PARTITA","LI HAI ROTTI TUTTI!","Tocca per iniziare","LIVELLO","LIVELLO SUPERATO","RACCHETTA RIDOTTA","Scegli la palla","Chiudi","INIZIA","LIVELLO SUCCESSIVO","GIOCA ANCORA","MAPPA","Oro","Si sblocca al livello {n}","Compra per {n} monete","Nuova palla sbloccata","Si sblocca con {n} stelle","COMPLIMENTI!","Hai raccolto {n} stelle!","Hai finito tutti i {n} livelli!","Si \xe8 aperto anche il mondo Egemenlik. Tocca il contatore delle stelle sulla mappa per attivarlo o toglierlo.","USA LA PALLA","DOPO",B.F3,B.HI,B.HH,B.Ic,B.HD,"MODALIT\xc0 INFINITA","LIVELLO DEL GIORNO","Oggi","Un nuovo livello molto difficile ogni giorno, con una sola vita. Finiscilo pi\xf9 giorni di fila per avere pi\xf9 oro.","Hai gi\xe0 preso l\u2019oro di oggi. Domani un nuovo livello.","Premio del giorno","{n} giorni di fila","FANTASTICO!","FORZIERE DEL TESORO","Un forziere del tesoro ti aspetta sulla mappa!","Palla a sorpresa","PRENDI",B.Hn,B.Hl,B.HV)
 B.E_=s(["Sport","Weltraum","Natur","Stein und Metall","Legenden"],t.s)
-B.HG=new A.ad([B.T,"STEINE ZERST\xd6REN",B.a1,"GEGEN DIE ZEIT",B.aq,"GOLD ZERST\xd6REN",B.ao,"BRONZE ZERST\xd6REN",B.ar,"SILBER ZERST\xd6REN",B.ap,"GLAS ZERST\xd6REN",B.Z,"KRISTALL ABSENKEN",B.U,"DIE STEINE SINKEN"],t._)
-B.HJ=new A.ad([B.T,"Zerst\xf6re alle Steine.",B.a1,"Zerst\xf6re alle Steine, bevor die Zeit abl\xe4uft.",B.aq,"Zerst\xf6re alle goldenen Steine, dann ist das Level geschafft.",B.ao,"Zerst\xf6re alle Bronzesteine, dann ist das Level geschafft.",B.ar,"Zerst\xf6re alle Silbersteine, dann ist das Level geschafft.",B.ap,"Zerst\xf6re alle Glassteine, dann ist das Level geschafft.",B.Z,"Zerst\xf6re die Steine darunter. Das Level endet, wenn der Kristall unten ankommt.",B.U,"Zerst\xf6re alle, bevor sie die Linie erreichen."],t._)
+B.HG=new A.ad([B.U,"STEINE ZERST\xd6REN",B.a1,"GEGEN DIE ZEIT",B.aq,"GOLD ZERST\xd6REN",B.ao,"BRONZE ZERST\xd6REN",B.ar,"SILBER ZERST\xd6REN",B.ap,"GLAS ZERST\xd6REN",B.Z,"KRISTALL ABSENKEN",B.R,"DIE STEINE SINKEN"],t._)
+B.HJ=new A.ad([B.U,"Zerst\xf6re alle Steine.",B.a1,"Zerst\xf6re alle Steine, bevor die Zeit abl\xe4uft.",B.aq,"Zerst\xf6re alle goldenen Steine, dann ist das Level geschafft.",B.ao,"Zerst\xf6re alle Bronzesteine, dann ist das Level geschafft.",B.ar,"Zerst\xf6re alle Silbersteine, dann ist das Level geschafft.",B.ap,"Zerst\xf6re alle Glassteine, dann ist das Level geschafft.",B.Z,"Zerst\xf6re die Steine darunter. Das Level endet, wenn der Kristall unten ankommt.",B.R,"Zerst\xf6re alle, bevor sie die Linie erreichen."],t._)
 B.Ia=new A.ad([B.bn,"Keine F\xe4higkeit",B.aN,"Verbrennt einen Stein daneben",B.ad,"Schl\xe4gt doppelt so hart zu",B.ae,"Bringt mehr Punkte",B.aD,"Fliegt durch manche Steine",B.b4,"Z\xfcndet goldenes Feuerwerk",B.am,"L\xe4sst mehr Gold fallen",B.an,"Dreht zu den Steinen ab",B.a9,"Ist etwas langsamer",B.aO,"Explodiert manchmal",B.a8,"L\xe4sst mehr Kr\xe4fte fallen"],t.dZ)
 B.Hy=new A.ad([B.aU,"BREITER SCHL\xc4GER",B.bt,"LANGSAMER BALL",B.bs,"DREI B\xc4LLE",B.bb,"LASER",B.ba,"MAGNET",B.X,"FEUERBALL",B.bu,"SCHILD",B.bc,"EXTRALEBEN"],t.xC)
 B.Hj=new A.ad([B.ay,"DER BOSS KOMMT",B.aj,"BOSS MIT SCHILD",B.ai,"BOSS, DER SICH TEILT",B.ah,"STEINEWERFER",B.aa,"FLAMMENBOSS",B.a0,"REISS DIE MAUERN EIN!"],t.d)
@@ -66297,8 +66294,8 @@ B.Hk=new A.ad([B.ay,"Besiege den Boss und zerst\xf6re alle Steine.",B.aj,"Solang
 B.HZ=new A.aQ(B.bP,["Bricht ein Eisstein, bekommen die Steine daneben Risse.","Gleitende Steine bewegen sich, wo Platz ist.","Der Ball fliegt in ein Portal und kommt aus dem anderen."],t.w)
 B.To=new A.h8("SPIELEN","FORTSETZEN","HAUPTMEN\xdc","TON AN","TON AUS","MIT MAUS SPIELEN","MIT TASTATUR SPIELEN","Bewege den Schl\xe4ger mit den Pfeiltasten links und rechts. Leertaste startet den Ball.","Zum Starten Leertaste dr\xfccken","MIT FINGER SPIELEN","DURCH NEIGEN SPIELEN","Bewege den Schl\xe4ger mit der Maus. Klicke, um den Ball zu starten.","Neige das Handy, um den Schl\xe4ger zu bewegen. Tippe, um den Ball zu starten.","Ziehe, um den Schl\xe4ger zu bewegen. Tippe, um den Ball zu starten.","Punkte","Level","Rekord","Neuer Rekord!","Leben","Pause","PAUSE","SPIEL VORBEI","ALLE ZERST\xd6RT!","Zum Starten tippen","LEVEL","LEVEL GESCHAFFT","KLEINER SCHL\xc4GER","W\xe4hle deinen Ball","Schlie\xdfen","START","N\xc4CHSTES LEVEL","NOCHMAL SPIELEN","KARTE","Gold","Ab Level {n} verf\xfcgbar","F\xfcr {n} Gold kaufen","Neuer Ball freigeschaltet","Ab {n} Sternen verf\xfcgbar","GL\xdcCKWUNSCH!","Du hast {n} Sterne gesammelt!","Du hast alle {n} Level geschafft!","Auch die Welt Egemenlik ist offen. Tippe auf der Karte auf den Sternz\xe4hler, um sie ein- oder auszuschalten.","BALL BENUTZEN","SP\xc4TER",B.E_,B.HG,B.HJ,B.Ia,B.Hy,"ENDLOSMODUS","LEVEL DES TAGES","Heute","Jeden Tag ein neues, sehr schweres Level mit nur einem Leben. Schaffe es Tag f\xfcr Tag und verdiene mehr Gold.","Du hast das Gold von heute. Morgen gibt es ein neues Level.","Tagesbelohnung","{n} Tage in Folge","FANTASTISCH!","SCHATZTRUHE","Auf der Karte wartet eine Schatztruhe auf dich!","\xdcberraschungsball","NEHMEN",B.Hj,B.Hk,B.HZ)
 B.Ej=s(["Sport","Espace","Nature","Pierre et m\xe9tal","L\xe9gendes"],t.s)
-B.HQ=new A.ad([B.T,"CASSE LES BRIQUES",B.a1,"CONTRE LA MONTRE",B.aq,"CASSE L\u2019OR",B.ao,"CASSE LE BRONZE",B.ar,"CASSE L\u2019ARGENT",B.ap,"CASSE LE VERRE",B.Z,"FAIS TOMBER LE CRISTAL",B.U,"LES BRIQUES DESCENDENT"],t._)
-B.HN=new A.ad([B.T,"Casse toutes les briques.",B.a1,"Casse toutes les briques avant la fin du temps.",B.aq,"Casse toutes les briques d\u2019or pour finir le niveau.",B.ao,"Casse toutes les briques de bronze pour finir le niveau.",B.ar,"Casse toutes les briques d\u2019argent pour finir le niveau.",B.ap,"Casse toutes les briques de verre pour finir le niveau.",B.Z,"Casse les briques du dessous : le niveau se termine quand le cristal tombe.",B.U,"Casse-les toutes avant qu\u2019elles atteignent la ligne."],t._)
+B.HQ=new A.ad([B.U,"CASSE LES BRIQUES",B.a1,"CONTRE LA MONTRE",B.aq,"CASSE L\u2019OR",B.ao,"CASSE LE BRONZE",B.ar,"CASSE L\u2019ARGENT",B.ap,"CASSE LE VERRE",B.Z,"FAIS TOMBER LE CRISTAL",B.R,"LES BRIQUES DESCENDENT"],t._)
+B.HN=new A.ad([B.U,"Casse toutes les briques.",B.a1,"Casse toutes les briques avant la fin du temps.",B.aq,"Casse toutes les briques d\u2019or pour finir le niveau.",B.ao,"Casse toutes les briques de bronze pour finir le niveau.",B.ar,"Casse toutes les briques d\u2019argent pour finir le niveau.",B.ap,"Casse toutes les briques de verre pour finir le niveau.",B.Z,"Casse les briques du dessous : le niveau se termine quand le cristal tombe.",B.R,"Casse-les toutes avant qu\u2019elles atteignent la ligne."],t._)
 B.Id=new A.ad([B.bn,"Aucun pouvoir",B.aN,"Br\xfble une brique voisine",B.ad,"Frappe deux fois plus fort",B.ae,"Rapporte plus de points",B.aD,"Traverse certaines briques",B.b4,"Lance des feux d\u2019artifice dor\xe9s",B.am,"Fait tomber plus d\u2019or",B.an,"Tourne vers les briques",B.a9,"Va un peu moins vite",B.aO,"Explose parfois",B.a8,"Fait tomber plus de bonus"],t.dZ)
 B.HB=new A.ad([B.aU,"RAQUETTE LARGE",B.bt,"BALLE LENTE",B.bs,"TROIS BALLES",B.bb,"LASER",B.ba,"AIMANT",B.X,"BOULE DE FEU",B.bu,"BOUCLIER",B.bc,"VIE BONUS"],t.xC)
 B.Hm=new A.ad([B.ay,"LE BOSS ARRIVE",B.aj,"BOSS \xc0 BOUCLIER",B.ai,"BOSS QUI SE DIVISE",B.ah,"LANCEUR DE BRIQUES",B.aa,"BOSS ENFLAMM\xc9",B.a0,"ABATS LES MURAILLES !"],t.d)
@@ -66306,8 +66303,8 @@ B.Hf=new A.ad([B.ay,"Bats le boss et casse toutes les briques.",B.aj,"Il est pro
 B.HU=new A.aQ(B.bP,["Une brique de glace qui casse fissure ses voisines.","Les briques glissantes bougent d\xe8s qu\u2019il y a de la place.","La balle entre par un portail et sort par l\u2019autre."],t.w)
 B.Tm=new A.h8("JOUER","REPRENDRE","MENU PRINCIPAL","ACTIVER LE SON","COUPER LE SON","JOUER \xc0 LA SOURIS","JOUER AU CLAVIER","D\xe9placez la raquette avec les fl\xe8ches gauche et droite. Espace lance la balle.","Appuyez sur espace pour commencer","JOUER AU DOIGT","JOUER EN INCLINANT","D\xe9placez la raquette avec la souris. Cliquez pour lancer la balle.","Inclinez le t\xe9l\xe9phone pour d\xe9placer la raquette. Touchez pour lancer la balle.","Faites glisser pour d\xe9placer la raquette. Touchez pour lancer la balle.","Score","Niveau","Record","Nouveau record !","Vies","Pause","EN PAUSE","PARTIE TERMIN\xc9E","TOUT EST CASS\xc9 !","Touchez pour commencer","NIVEAU","NIVEAU R\xc9USSI","RAQUETTE R\xc9DUITE","Choisissez votre balle","Fermer","COMMENCER","NIVEAU SUIVANT","REJOUER","CARTE","Or","Se d\xe9bloque au niveau {n}","Acheter pour {n} pi\xe8ces","Nouvelle balle d\xe9bloqu\xe9e","Se d\xe9bloque \xe0 {n} \xe9toiles","F\xc9LICITATIONS !","Tu as r\xe9uni {n} \xe9toiles !","Tu as termin\xe9 les {n} niveaux !","Le monde Egemenlik est aussi ouvert. Touche le compteur d\u2019\xe9toiles sur la carte pour l\u2019activer ou le quitter.","UTILISER LA BALLE","PLUS TARD",B.Ej,B.HQ,B.HN,B.Id,B.HB,"MODE INFINI","NIVEAU DU JOUR","Aujourd\u2019hui","Un nouveau niveau tr\xe8s difficile chaque jour, avec une seule vie. Termine-le plusieurs jours de suite pour gagner plus d\u2019or.","Tu as d\xe9j\xe0 l\u2019or du jour. Un nouveau niveau arrive demain.","R\xe9compense du jour","{n} jours de suite","INCROYABLE !","COFFRE AU TR\xc9SOR","Un coffre au tr\xe9sor t\u2019attend sur la carte !","Balle surprise","PRENDRE",B.Hm,B.Hf,B.HU)
 B.FD=s(["Esportes","Espa\xe7o","Natureza","Pedra e metal","Lendas"],t.s)
-B.HO=new A.ad([B.T,"QUEBRE OS TIJOLOS",B.a1,"CONTRA O TEMPO",B.aq,"QUEBRE O OURO",B.ao,"QUEBRE O BRONZE",B.ar,"QUEBRE A PRATA",B.ap,"QUEBRE O VIDRO",B.Z,"DERRUBE O CRISTAL",B.U,"OS TIJOLOS DESCEM"],t._)
-B.HP=new A.ad([B.T,"Quebre todos os tijolos.",B.a1,"Quebre todos os tijolos antes que o tempo acabe.",B.aq,"Quebre todos os tijolos de ouro para terminar a fase.",B.ao,"Quebre todos os tijolos de bronze para terminar a fase.",B.ar,"Quebre todos os tijolos de prata para terminar a fase.",B.ap,"Quebre todos os tijolos de vidro para terminar a fase.",B.Z,"Quebre os tijolos de baixo; a fase termina quando o cristal cai.",B.U,"Quebre todos antes que cheguem \xe0 linha."],t._)
+B.HO=new A.ad([B.U,"QUEBRE OS TIJOLOS",B.a1,"CONTRA O TEMPO",B.aq,"QUEBRE O OURO",B.ao,"QUEBRE O BRONZE",B.ar,"QUEBRE A PRATA",B.ap,"QUEBRE O VIDRO",B.Z,"DERRUBE O CRISTAL",B.R,"OS TIJOLOS DESCEM"],t._)
+B.HP=new A.ad([B.U,"Quebre todos os tijolos.",B.a1,"Quebre todos os tijolos antes que o tempo acabe.",B.aq,"Quebre todos os tijolos de ouro para terminar a fase.",B.ao,"Quebre todos os tijolos de bronze para terminar a fase.",B.ar,"Quebre todos os tijolos de prata para terminar a fase.",B.ap,"Quebre todos os tijolos de vidro para terminar a fase.",B.Z,"Quebre os tijolos de baixo; a fase termina quando o cristal cai.",B.R,"Quebre todos antes que cheguem \xe0 linha."],t._)
 B.I9=new A.ad([B.bn,"Sem habilidade",B.aN,"Queima um tijolo vizinho",B.ad,"Bate duas vezes mais forte",B.ae,"D\xe1 mais pontos",B.aD,"Atravessa alguns tijolos",B.b4,"Solta fogos de artif\xedcio dourados",B.am,"Solta mais ouro",B.an,"Faz curva at\xe9 os tijolos",B.a9,"Vai um pouco mais devagar",B.aO,"\xc0s vezes explode",B.a8,"Solta mais poderes"],t.dZ)
 B.Hz=new A.ad([B.aU,"RAQUETE LARGA",B.bt,"BOLA LENTA",B.bs,"TR\xcaS BOLAS",B.bb,"LASER",B.ba,"\xcdM\xc3",B.X,"BOLA DE FOGO",B.bu,"ESCUDO",B.bc,"VIDA EXTRA"],t.xC)
 B.Hg=new A.ad([B.ay,"O CHEFE VEM A\xcd",B.aj,"CHEFE COM ESCUDO",B.ai,"CHEFE QUE SE DIVIDE",B.ah,"CHEFE LAN\xc7A-TIJOLOS",B.aa,"CHEFE EM CHAMAS",B.a0,"DERRUBE AS MURALHAS!"],t.d)
@@ -67355,7 +67352,7 @@ B.bD=new A.jN(2,"down")
 B.bE=new A.jN(3,"left")
 B.Vv=new A.E3(0,"closedLoop")
 B.Vw=new A.E3(3,"stop")
-B.S=new A.uo(1,"isTrue")
+B.T=new A.uo(1,"isTrue")
 B.eu=new A.uo(2,"isFalse")
 B.Tt=A.b5("ak7")
 B.Tu=A.b5("fI")
