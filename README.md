@@ -1,9 +1,9 @@
-# Arkanoid 3D (web)
+# ŞAHİ 1453 (web)
 
-Arkanoid 3D oyununun web yayın dosyaları.
+ŞAHİ 1453 oyununun web yayın dosyaları.
 
 Bu depo yalnızca derlenmiş çıktıyı tutar
-(`flutter build web --release --wasm --base-href /bw-arkanoid-web/`).
+(`flutter build web --release --wasm`).
 
 ## Lisans dosyasındaki e-posta adresleri
 
